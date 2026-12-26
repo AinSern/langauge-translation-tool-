@@ -1,6 +1,5 @@
 # langauge-translation-tool-
 Python-based language translation tool that translates text across dozens of languages using the Google Translate API, with built-in retry handling for rate limits
- # Language Translation Tool
 
 A simple web app that translates text between languages. Enter your text, choose the source and target languages, and get the translation instantly.
 
