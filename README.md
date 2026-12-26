@@ -18,8 +18,7 @@ A simple web app that translates text between languages. Enter your text, choose
 - Python 3.9+
 - Streamlit (user interface)
 - deep-translator (Google Translate)
-- gTTS (text-to-speech, optional)
-
+- 
 ## Project Structure
 translation-tool/
 ├── app.py # Streamlit UI
